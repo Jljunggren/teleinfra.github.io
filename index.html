@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Teleinfra</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#071a2f;--ink:#eaf4fc;--soft:#a8c2da;--band:#0d3a69;--on:#ffffff;--sun:#2e9ce1;--line:#2e9ce1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#071a2f;--ink:#eaf4fc;--soft:#a8c2da;--band:#0d3a69;--line:#2e9ce1}}
+:root[data-theme="dark"]{--bg:#071a2f;--ink:#eaf4fc;--soft:#a8c2da;--band:#0d3a69;--line:#2e9ce1}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+.w{max-width:64rem;margin:auto;padding:0 1.25rem}
+header .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.75rem;padding-block:1.25rem}
+a{color:inherit}
+nav{display:flex;gap:1.25rem}
+h1{font-size:clamp(2.5rem,7vw,4.75rem);line-height:1.05;max-width:18ch}
+h2{font-size:2rem;margin-bottom:1.25rem}
+h3{font-size:1.25rem}
+.hero{padding-block:4rem}
+.hero ul{color:var(--soft);max-width:40rem;margin:1.5rem 0 2rem;padding-left:1.2rem;font-size:1.2rem}
+.hero li{margin-bottom:.5rem}
+.hero li::marker{color:var(--sun)}
+.btn{display:inline-block;background:var(--sun);color:#061a30;font-weight:700;text-decoration:none;padding:.8rem 1.4rem;border-radius:.4rem}
+section{padding-block:3rem}
+#tjanster{padding-bottom:5rem}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem}
+.row>*{border-top:3px solid var(--line);padding-top:1rem}
+.row p,.row li span{color:var(--soft);display:block}
+ol.row{padding:0;list-style-position:inside}
+.band{background:var(--band);color:var(--on)}
+.band p{margin-bottom:1.5rem}
+.logo{display:flex;align-items:center;gap:.7rem;font:2rem Arial,Helvetica,sans-serif;color:#2e9ce1}
+.logo b{color:#fff}
+header .w{align-items:center}
+footer{padding-block:1.5rem;font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="w"><div class="logo" role="img" aria-label="Teleinfra"><svg width="48" height="54" viewBox="0 0 100 112" aria-hidden="true"><path d="M50 4 93 18V54C93 81 76 99 50 108 24 99 7 81 7 54V18Z" fill="#0b4c8c" stroke="#eaf4fc" stroke-width="5" stroke-linejoin="round"/><g stroke-width="7" stroke-linecap="round"><path d="M26 48V60M74 48V60M38 39V69M62 39V69" stroke="#fff"/><path d="M50 28V80" stroke="#2e9ce1"/></g></svg><span><b>Tele</b>infra</span></div><nav><a href="#tjanster">Tjänster</a><a href="#kontakt">Kontakt</a></nav></div></header>
+<main>
+<div class="w hero">
+<h1>Robust digital infrastruktur för ett starkt totalförsvar.</h1>
+<ul>
+<li>Vi bygger, säkrar och förvaltar fiber, stadsnät och IoT</li>
+<li>Samhällskritisk radiokommunikation: Rakel, Tetra och SWEN/Rakel G2</li>
+<li>Helhetsansvar från upphandling och kravställning till besiktigat nät</li>
+<li>System som lever upp till kraven i NIS 2, LEK och PTS regelverk</li>
+</ul>
+<a class="btn" href="#kontakt">Kontakta oss</a>
+</div>
+<section id="tjanster" class="w"><h2>Våra tjänster</h2><div class="row">
+<div><h3>Samhällskritisk radiokommunikation</h3><p>Rakel, Tetra och SWEN/Rakel G2, inklusive inomhusnät, drift, felsökning och utbildning.</p></div>
+<div><h3>Fiber, stadsnät och IoT</h3><p>Projektering, utbyggnad och förvaltning av fibernät, stadsnät och IoT-lösningar.</p></div>
+<div><h3>Projekt- och byggledning</h3><p>Vi leder tekniska projekt, entreprenader och installationer, från planering till besiktning.</p></div>
+<div><h3>Säkerhet och regelefterlevnad</h3><p>Stöd kring CSL/NIS 2, LEK och PTS regelverk, med kontinuitetsplaner, RSA och övningar.</p></div>
+<div><h3>Upphandling och kravställning</h3><p>Tekniska kravspecifikationer, anbudsunderlag samt uppföljning av avtal och leverantörer.</p></div>
+<div><h3>Siteanskaffning och Civil Works</h3><p>Siteanskaffning (SA) och Civil Works (CW) för mobilbasstationer, från val av plats till byggarbeten.</p></div>
+</div></section>
+<section id="kontakt" class="band"><div class="w"><h2>Kontakta oss</h2><p>Mejla eller ring, så ser vi hur vi kan hjälpa er.<br><strong>test</strong><br>info@teleinfra.eu<br>Telefon: test</p><a class="btn" href="mailto:info@teleinfra.eu">Skicka mejl</a></div></section>
+</main>
+<footer><div class="w">© 2027 Teleinfra</div></footer>
+</body>
+</html>
